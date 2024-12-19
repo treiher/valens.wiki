@@ -27,3 +27,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 ```
 
 </details>
+
+## Charts
+
+To achieve a consistent style, use the following approach:
+
+- For totals, use area plots. The area has the same color as the line, but with less opacity.
+- For averages, use line plots. For raw values or other additional information, use band plots with the same color as the average, but with less opacity.
